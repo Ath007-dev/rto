@@ -27,8 +27,8 @@ function Navbar() {
     <header className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-6xl">
       <nav className="flex items-center justify-between rounded-2xl border border-white/10 bg-black/60 backdrop-blur-md px-6 py-3">
         <div className="flex items-center gap-8">
-          <span className="font-display text-lg tracking-tight">
-            road<span className="text-coral">first</span>
+          <span className="font-display text-base sm:text-lg tracking-tight">
+            Jai Maa Tara <span className="text-coral">Enterprise</span>
           </span>
           <div className="hidden md:flex items-center gap-6 text-sm text-mute">
             <a href="#pipeline" className="hover:text-ink transition-colors">How it works</a>
@@ -96,7 +96,7 @@ function Hero() {
           transition={{ duration: 0.7, delay: 0.25 }}
           className="font-body font-semibold text-4xl sm:text-6xl leading-[1.05] text-ink"
         >
-          Skip the RTO lines.
+          Welcome to Jai Maa Tara Enterprises
           <br />
           <span className="font-display italic font-medium text-coral">We handle the paperwork.</span>
         </motion.h1>
@@ -115,14 +115,14 @@ function Hero() {
             <div className="flex items-center gap-3 rounded-xl bg-black/40 border border-white/10 px-4 py-3">
               <MapPin className="text-coral shrink-0" size={20} />
               <div>
-                <p className="text-sm text-ink">4th Floor, Prestige Tower</p>
-                <p className="text-xs text-mute">Bengaluru, Karnataka, India</p>
+                <p className="text-sm text-ink">1/1 Kumardhubi bazar</p>
+                <p className="text-xs text-mute">Dhanbad, Jharkhand 828203</p>
               </div>
             </div>
-            <a href="tel:+911234567890" className="flex items-center gap-3 rounded-xl bg-black/40 border border-white/10 px-4 py-3 hover:border-coral/50 transition-colors group">
+            <a href="tel:+919988800459" className="flex items-center gap-3 rounded-xl bg-black/40 border border-white/10 px-4 py-3 hover:border-coral/50 transition-colors group">
               <Phone className="text-coral shrink-0" size={20} />
               <div className="flex-1">
-                <p className="text-sm text-ink">+91 12345 67890</p>
+                <p className="text-sm text-ink">+91 99888 00459</p>
                 <p className="text-xs text-mute">Call for same-day pickup</p>
               </div>
               <ArrowRight size={16} className="text-mute group-hover:text-coral group-hover:translate-x-0.5 transition-all" />
@@ -312,7 +312,7 @@ function Footer() {
   return (
     <footer className="py-10 px-6 border-t border-white/5 text-center text-sm text-mute">
       <p>
-        road<span className="text-coral">first</span> — RTO paperwork, handled. &copy; {year}
+        Jai Maa Tara <span className="text-coral">Enterprise</span> — RTO paperwork, handled. &copy; {year}
       </p>
     </footer>
   );
