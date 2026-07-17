@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #0a0a09;
+  --color-panel: #14120e;
+  --color-coral: #ff5c43;
+  --color-coral-dim: #c9432c;
+  --color-brass: #c9a227;
+  --color-ink: #f4f1e8;
+  --color-mute: #9c9a92;
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+  --font-plate: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+@keyframes drift-in {
+  0% { transform: translate(-12%, 6%) rotate(-6deg); opacity: 0; }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+}
+.animate-drift {
+  animation: drift-in 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.glow-coral {
+  filter: drop-shadow(0 0 24px rgba(255, 92, 67, 0.45));
+}
+
+.dash-road {
+  stroke-dasharray: 10 10;
+}
+
+.mask-fade {
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
